@@ -32,7 +32,8 @@
 .header {
   display: grid;
   min-block-size: clamp(327px, 25.7vw, 370px);
-  margin-block: 100px;
+  margin-block-start: 100px;
+  margin-block-end: 50px;
   padding-inline: clamp(20px, 4vw, 48px);
   border: 2px solid var(--border-color);
   background-color: var(--background-color);
@@ -48,14 +49,14 @@
 
 .header__logo-main {
   font-family: var(--font-accent), monospace;
-  font-size: clamp(48px, 4.45vw, 64px);
+  font-size: clamp(46px, 4.3vw, 62px);
   line-height: 1.2;
   white-space: nowrap;
 }
 
 .header__logo-subtitle {
   font-family: var(--font-accent), monospace;
-  font-size: clamp(12px, 1.1vw, 16px);
+  font-size: clamp(14px, 1.6vw, 23px);
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -285,6 +286,7 @@
   background-color: var(--background-color);
   color: var(--text-color);
 }
+
 
 .dialog[open] {
   display: grid;
