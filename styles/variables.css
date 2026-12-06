@@ -6,6 +6,18 @@
   --font-weight-main: 400;
   --font-weight-title: 700;
 
+  --content-width: clamp(320px, 100%, 700px);
+
+  --border-color: #000;
+  --background-color: #fff;
+  --text-color: #000;
+  --button-text-color: #fff;
+  --accent-color: #000;
+  --label-stroke-color: #fff;
+
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+
   --page-background:
     repeating-linear-gradient(
       90deg,
