@@ -35,7 +35,7 @@
   display: grid;
   min-block-size: clamp(327px, 25.7vw, 370px);
   margin-block-start: 100px;
-  margin-block-end: 50px;
+  margin-block-end: 100px;
   padding-inline: clamp(20px, 4vw, 48px);
   border: 2px solid var(--border-color);
   background-color: var(--background-color);
