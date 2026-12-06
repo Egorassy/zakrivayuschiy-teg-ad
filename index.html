@@ -344,6 +344,7 @@
         aria-controls="save-dialog"
         command="show-modal"
         commandfor="save-dialog"
+        onclick="if (!('commandForElement' in HTMLButtonElement.prototype)) document.querySelector('#save-dialog').showModal()"
       >
         <svg
           class="save-button__icon"
@@ -373,6 +374,7 @@
           type="button"
           command="close"
           commandfor="save-dialog"
+          onclick="if (!('commandForElement' in HTMLButtonElement.prototype)) document.querySelector('#save-dialog').close()"
         >
           <span class="button__text">ОК</span>
         </button>
