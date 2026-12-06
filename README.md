@@ -1,1 +1,1 @@
-https://github.com/Egorassy/zakrivayuschiy-teg-ad
+https://egorassy.github.io/zakrivayuschiy-teg-ad/
